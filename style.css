@@ -1,0 +1,187 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f7fb;
+  color: #1f2937;
+  line-height: 1.6;
+}
+
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e40af);
+  color: white;
+  padding: 30px 8%;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 600;
+}
+
+.hero-content {
+  max-width: 850px;
+  margin-top: 140px;
+}
+
+.tag {
+  color: #93c5fd;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.hero h1 {
+  font-size: 52px;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  max-width: 700px;
+}
+
+.buttons {
+  margin-top: 30px;
+}
+
+.btn {
+  padding: 14px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  display: inline-block;
+  margin-right: 12px;
+  font-weight: bold;
+}
+
+.primary {
+  background: #38bdf8;
+  color: #0f172a;
+}
+
+.secondary {
+  border: 1px solid white;
+  color: white;
+}
+
+section {
+  padding: 80px 8%;
+}
+
+.about,
+.skills,
+.projects,
+.cta {
+  text-align: center;
+}
+
+section h2 {
+  font-size: 36px;
+  margin-bottom: 25px;
+  color: #0f172a;
+}
+
+.about p,
+.cta p {
+  max-width: 800px;
+  margin: auto;
+  font-size: 18px;
+}
+
+.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.skill-grid span {
+  background: white;
+  padding: 18px;
+  border-radius: 10px;
+  font-weight: bold;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.project-card {
+  background: white;
+  text-align: left;
+  padding: 28px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+}
+
+.project-card h3 {
+  color: #1e40af;
+  margin-bottom: 12px;
+}
+
+.tech {
+  margin: 18px 0;
+  color: #2563eb;
+  font-weight: bold;
+}
+
+.project-card a {
+  color: #0f172a;
+  font-weight: bold;
+}
+
+.cta {
+  background: #0f172a;
+  color: white;
+}
+
+.cta h2 {
+  color: white;
+}
+
+footer {
+  background: #020617;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+footer a {
+  color: #38bdf8;
+}
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero-content {
+    margin-top: 90px;
+  }
+}
