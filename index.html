@@ -4,111 +4,279 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Phindulo Khwidzhi | IT & Data Portfolio</title>
+
   <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
 
-<header class="hero">
-  <nav>
-    <h2>Phindulo Khwidzhi</h2>
-    <div>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-    </div>
-  </nav>
+  <!-- HERO SECTION -->
+  <header class="hero">
 
-  <div class="hero-content">
-    <p class="tag">IT Technician • Data Analyst • Developer</p>
-    <h1>Building practical IT, data, and business systems that solve real problems.</h1>
+    <nav>
+      <h2 class="logo">Phindulo Khwidzhi</h2>
+
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <div class="hero-content">
+
+      <p class="tag">
+        IT Technician • Data Analyst • Full Stack Developer
+      </p>
+
+      <h1>
+        Building practical IT systems, data solutions,
+        and business applications that solve real-world problems.
+      </h1>
+
+      <p class="hero-description">
+        I specialize in IT support, Power BI dashboards,
+        Microsoft Fabric, automation, APIs,
+        database systems, and full-stack web development.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="primary-btn">
+          View My Projects
+        </a>
+
+        <a href="mailto:khwidzhiliphindulo@gmail.com" class="secondary-btn">
+          Contact Me
+        </a>
+      </div>
+
+    </div>
+
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+
+    <h2>About Me</h2>
+
     <p>
-      I create dashboards, automate workflows, build database-driven systems, and design tools
-      that help companies make better decisions.
+      I am an IT professional with practical experience in IT support,
+      data analytics, business intelligence, and software development.
+      My focus is building modern systems that improve operational efficiency,
+      automate processes, and support business decision-making.
     </p>
 
-    <div class="buttons">
-      <a href="#projects" class="btn primary">View Projects</a>
-      <a href="mailto:your-email@example.com" class="btn secondary">Contact Me</a>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="skills">
+
+    <h2>Technical Skills</h2>
+
+    <div class="skill-grid">
+
+      <div class="skill-card">Power BI</div>
+    <div class="skill-card">Microsoft Fabric</div>
+    <div class="skill-card">SQL Server</div>
+    <div class="skill-card">PostgreSQL</div>
+    <div class="skill-card">Python Automation</div>
+    <div class="skill-card">REST APIs</div>
+    <div class="skill-card">Node.js</div>
+    <div class="skill-card">React</div>
+    <div class="skill-card">JavaScript</div>
+    <div class="skill-card">HTML & CSS</div>
+    <div class="skill-card">Excel & PivotTables</div>
+    <div class="skill-card">Data Modeling</div>
+    <div class="skill-card">Data Analytics</div>
+    <div class="skill-card">Dashboard Development</div>
+    <div class="skill-card">IT Support</div>
+    <div class="skill-card">Database Design</div>
+
     </div>
-  </div>
-</header>
 
-<section class="about">
-  <h2>About Me</h2>
-  <p>
-    I am an IT professional with experience in technical support, data analysis, Power BI,
-    SQL, Microsoft Fabric, web development, and automation. My focus is creating real-world
-    business solutions that are useful, clean, and professional.
-  </p>
-</section>
+  </section>
 
-<section id="skills" class="skills">
-  <h2>Technical Skills</h2>
-  <div class="skill-grid">
-    <span>Power BI</span>
-    <span>SQL Server</span>
-    <span>Microsoft Fabric</span>
-    <span>Python Automation</span>
-    <span>JavaScript</span>
-    <span>HTML & CSS</span>
-    <span>REST APIs</span>
-    <span>IT Support</span>
-  </div>
-</section>
+  <!-- PROJECTS -->
+  <section id="projects" class="projects">
 
-<section id="projects" class="projects">
-  <h2>Featured Projects</h2>
+    <h2>Featured Projects</h2>
 
-  <div class="project-grid">
+    <div class="project-grid">
 
-    <div class="project-card">
-      <h3>Vehicle Pre-use Inspection System</h3>
-      <p>
-        A mobile-friendly mining inspection system with QR scanning, operator submissions,
-        supervisor approvals, and admin vehicle management.
+      <!-- PROJECT 1 -->
+      <div class="project-card">
+
+        <h3>Mining Vehicle Pre-Use Inspection Platform</h3>
+
+        <p>
+          Digitized mining vehicle inspections using QR-based workflows,
+          mobile inspection forms, defect photo uploads,
+          and real-time inspection tracking.
+        </p>
+
+        <div class="tech">
+          React • Node.js • PostgreSQL • Supabase • Vercel • Render
+        </div>
+
+        <div class="project-buttons">
+
+          <a href="https://vehicle-inspection-system-alpha.vercel.app/"
+             target="_blank"
+             class="live-btn">
+             Live Demo
+          </a>
+
+          <a href="https://github.com/phindulo1-khwidzhili2/vehicle-inspection-system"
+             target="_blank"
+             class="github-btn">
+             GitHub
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- PROJECT 2 -->
+      <div class="project-card">
+
+        <h3>YouTube Analytics Dashboard</h3>
+
+        <p>
+          Automated YouTube API data extraction using Python,
+          scheduled daily, and visualized in Power BI for
+          subscriber and views tracking.
+        </p>
+
+        <div class="tech">
+          Python • API • Power BI • Task Scheduler
+        </div>
+
+        <div class="project-buttons">
+
+          <a href="#"
+             class="live-btn">
+             Live Demo
+          </a>
+
+          <a href="#"
+             class="github-btn">
+             GitHub
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- PROJECT 3 -->
+      <div class="project-card">
+
+        <h3>Mining Operations Dashboard</h3>
+
+        <p>
+          A Power BI dashboard for mining operations,
+          production tracking, shipment movement,
+          and operational decision-making.
+        </p>
+
+        <div class="tech">
+          Power BI • SQL • Data Modeling
+        </div>
+
+        <div class="project-buttons">
+
+          <a href="#"
+             class="live-btn">
+             Live Demo
+          </a>
+
+          <a href="#"
+             class="github-btn">
+             GitHub
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="experience">
+
+    <h2>Professional Experience</h2>
+
+    <div class="experience-card">
+
+      <h3>IT Technician & Data Analyst</h3>
+
+      <p class="company">
+        Mining & Industrial Operations
       </p>
-      <div class="tech">React • Node.js • PostgreSQL • Supabase</div>
-      <a href="#">View Project</a>
-    </div>
 
-    <div class="project-card">
-      <h3>YouTube Analytics Dashboard</h3>
       <p>
-        Automated YouTube API data extraction using Python, scheduled daily, and visualized
-        in Power BI for subscriber and views tracking.
+        Supporting business operations through IT infrastructure,
+        troubleshooting, reporting systems,
+        dashboard development, and automation solutions.
       </p>
-      <div class="tech">Python • API • Power BI • Task Scheduler</div>
-      <a href="#">View Project</a>
+
     </div>
 
-    <div class="project-card">
-      <h3>Mining Operations Dashboard</h3>
-      <p>
-        A Power BI dashboard for mining operations, production tracking, shipment movement,
-        and operational decision-making.
-      </p>
-      <div class="tech">Power BI • SQL • Data Modeling</div>
-      <a href="#">View Project</a>
-    </div>
+  </section>
 
-  </div>
-</section>
+  <!-- CALL TO ACTION -->
+  <section class="cta">
 
-<section class="cta">
-  <h2>Looking for an IT Technician, Data Analyst, or Junior Developer?</h2>
-  <p>I am ready to contribute to real business systems and grow in a professional environment.</p>
-  <a href="mailto:your-email@example.com" class="btn primary">Hire Me</a>
-</section>
+    <h2>
+      Looking for an IT Technician,
+      Data Analyst, or Junior Developer?
+    </h2>
 
-<footer id="contact">
-  <p>© 2026 Phindulo Khwidzhi</p>
-  <p>
-    <a href="mailto:your-email@example.com">Email</a> |
-    <a href="https://www.linkedin.com/in/your-profile" target="_blank">LinkedIn</a> |
-    <a href="https://github.com/your-username" target="_blank">GitHub</a>
-  </p>
-</footer>
+    <p>
+      I am passionate about building real business solutions,
+      solving technical challenges,
+      and growing within innovative organizations.
+    </p>
 
-<script src="script.js"></script>
+    <a href="mailto:khwidzhiliphindulo@gmail.com"
+       class="primary-btn">
+       Hire Me
+    </a>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact">
+
+    <h3>Contact</h3>
+
+    <p>Email: khwidzhiliphindulo@gmail.com</p>
+
+    <p>
+      LinkedIn:
+      <a href="https://www.linkedin.com/in/phindulo-khwidzhili-15356020a/"
+         target="_blank">
+         linkedin.com/in/phindulo-khwidzhili-15356020a
+      </a>
+    </p>
+
+    <p>
+      GitHub:
+      <a href="https://github.com/your-username"
+         target="_blank">
+         github.com/your-username
+      </a>
+    </p>
+
+    <p class="copyright">
+      © 2026 Phindulo Khwidzhi. All Rights Reserved.
+    </p>
+
+  </footer>
+
+  <script src="script.js"></script>
+
 </body>
 </html>
